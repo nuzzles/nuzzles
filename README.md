@@ -7,6 +7,6 @@
  [📋 Résumé](https://spencer.imbleau.com/resume)\
 📧 Contact methods are available on my website.
 
-I am notably involved in [linebender](https://linebender.org), [rust](https://rust-lang.org/), [bevy](https://bevy.org), and [trunk](https://trunkrs.dev/).
+I am a [Rust team member](https://rust-lang.org/governance/people/nuzzles/), an [MCP member](https://github.com/modelcontextprotocol), a [Bevy member](https://bevy.org), a [Linebender maintainer](https://linebender.org), and a [Trunk core maintainer](https://github.com/trunk-rs/trunk).
 
 </div>
